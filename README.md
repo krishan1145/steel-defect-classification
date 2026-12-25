@@ -1,4 +1,5 @@
 # Steel Surface Defect Classification with a CNN
+**[Try the live demo](https://krishan-steel-defect-classification.streamlit.app/)**
 
 A small CNN (98k parameters, PyTorch) that sorts photos of hot-rolled steel into 6 defect types, plus a test of **whether its high accuracy survives darker, noisier or blurrier photos**.
 
