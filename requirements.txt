@@ -1,0 +1,9 @@
+torch
+torchvision
+numpy
+pillow
+streamlit>=1.50
+# only needed for the notebook
+matplotlib
+scikit-learn
+jupyter
